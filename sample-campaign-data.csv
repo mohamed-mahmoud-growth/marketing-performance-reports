@@ -1,0 +1,6 @@
+Date,Campaign,Platform,Spend,Impressions,Clicks,Messages,Leads,Valid leads,Viewings,Deals won,Sales value
+2026-01-01,campaign-a,Meta,spend-1,impressions-1,clicks-1,messages-1,leads-1,valid-1,viewings-1,deals-1,value-1
+2026-01-02,campaign-a,Meta,spend-2,impressions-2,clicks-2,messages-2,leads-2,valid-2,viewings-2,deals-2,value-2
+2026-01-01,campaign-b,Meta,spend-3,impressions-3,clicks-3,messages-3,leads-3,valid-3,viewings-3,deals-3,value-3
+2026-01-01,campaign-c,Google,spend-4,impressions-4,clicks-4,messages-4,leads-4,valid-4,viewings-4,deals-4,value-4
+2026-01-02,campaign-c,Google,spend-5,impressions-5,clicks-5,messages-5,leads-5,valid-5,viewings-5,deals-5,value-5
